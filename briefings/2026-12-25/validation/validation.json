@@ -1,0 +1,10 @@
+{
+  "errors": [],
+  "metrics": {
+    "item_count": 48,
+    "link_count": 48,
+    "word_count": 3083
+  },
+  "passed": true,
+  "warnings": []
+}
